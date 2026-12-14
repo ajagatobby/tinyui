@@ -1,0 +1,114 @@
+/* Design tokens. Rules and reasons: DESIGN.md. To make it yours, set the variables below again after this import. */
+@import "./parts.css";
+
+/* Dark mode is a class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), Arial, sans-serif;
+  --font-display: var(--font-inter), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-mono-system: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* static: charts read these as variables, so Tailwind must not drop the ones it sees no class for.
+ * canvas (sidebar, page edge) < raised (content panel) < pop (menus, dialogs, in parts.css) */
+@theme static {
+  --color-canvas: #fafafa;
+  --color-raised: #ffffff;
+  --color-hover: #f5f5f6;
+  --color-selected: #efeff0;
+  --color-ink: #333333; /* selected and primary text */
+  --color-ink-2: #555555; /* longer secondary text */
+  --color-ink-3: #6b6b6b; /* resting nav, labels, icons, placeholders: at least 4.5:1 on every surface */
+  --color-ink-4: #a3a3a3; /* lines and marks, never text */
+  --color-line: #eeeff2; /* table and panel lines */
+  --color-line-strong: #e0e1e5; /* control outlines */
+  --color-on-ink: #ffffff;
+
+  /* Colour and hover changes use plain "ease". */
+  --default-transition-timing-function: ease;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-canvas: #171717;
+  --color-raised: #1c1c1c;
+  --color-hover: #222222;
+  --color-selected: #282828;
+  --color-ink: #ededed;
+  --color-ink-2: #b8b8b8;
+  --color-ink-3: #9c9c9c;
+  --color-ink-4: #626262;
+  --color-line: #292929;
+  --color-line-strong: #363636;
+  --color-on-ink: #171717;
+}
+
+/* Popups are a step lighter than the page in dark mode, so what sits on them moves up a step too. */
+.dark .bg-pop {
+  --color-hover: #2a2a2a;
+  --color-selected: #343434;
+  --color-track: #2e2e2e;
+  --color-thumb: #454545;
+  --color-field: #2f2f2f;
+  --color-line: #333333;
+  --color-line-strong: #404040;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+    overscroll-behavior: none; /* the app itself never bounces */
+  }
+  body {
+    color: var(--color-ink);
+    background: var(--color-canvas);
+  }
+  button {
+    cursor: pointer;
+  }
+  ::selection {
+    background: rgb(31 138 255 / 0.25);
+  }
+}
+
+/* Below 16px iPhones zoom the page when a field gets focus. */
+@media (pointer: coarse) {
+  input,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Reduced motion is gentler, not off: things still fade and change colour, they just stop travelling. Spinners keep
+ * turning, because a still one looks broken. Motion components follow the same rule through UIProvider. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-property: color, background-color, border-color, outline-color, fill, stroke, opacity, filter, visibility !important;
+  }
+}

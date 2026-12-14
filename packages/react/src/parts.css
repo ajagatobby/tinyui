@@ -1,0 +1,255 @@
+/* What the components need on top of an app's own ink, line, canvas, raised, hover and selected colours. Most apps get
+ * it through tokens.css. An app that has those colours already imports only this file. Nothing here touches the page
+ * itself or a class the app already had, except scroll.css: it colours every scrollbar. */
+@import "./typography.css";
+@import "./density.css";
+@import "./scroll.css";
+
+/* Tailwind makes the classes these components use, so an app does not have to point at this folder itself. */
+@source "./";
+
+@theme static {
+  --color-pop: #ffffff;
+  --color-picked: #f0f7ff; /* a picked row: the accent, very light, so the lines still show */
+  --color-track: #ededed; /* segmented tabs, switch off */
+  --color-thumb: #ffffff; /* the selected tab */
+  --color-field: #f4f4f4;
+
+  --color-ink-strong: #171717; /* titles, figures */
+
+  /* Solid ink: primary buttons, tooltips */
+  --color-solid: #171717;
+  --color-solid-hover: #3a3a3a;
+
+  /* Brand blue: focus, unread dots, checked controls. Text links use accent-ink. */
+  --color-accent: #1f8aff;
+  --color-accent-ink: #1668d0;
+
+  /* Status. Soft pair for badges, solid for dots and ticks. Never used for a plain chart series. */
+  --color-good: #3fae49;
+  --color-good-soft: #e2f4e4;
+  --color-good-ink: #1f7a36;
+  --color-fair: #5b7ff5;
+  --color-fair-soft: #e6f0fe;
+  --color-fair-ink: #1d5fc4;
+  --color-warn: #f3bf3f;
+  --color-warn-soft: #fdf1d8;
+  --color-warn-ink: #8a5a00;
+  --color-bad: #e5484d;
+  --color-bad-soft: #fde8e6;
+  --color-bad-ink: #b3261e;
+  --color-tick: #d3d3d3; /* an empty score tick */
+
+  /* The button that deletes something, and the press that holds it. Always with white on it, so the same in both themes. */
+  --color-bad-solid: #d1343a;
+  --color-bad-solid-hover: #b92a30;
+
+  /* Over the page while a dialog or a drawer is open. */
+  --color-scrim: rgb(0 0 0 / 0.3);
+
+  /* Chart series, in this order. Checked for colour-blind separation on the raised surface: changing one means
+   * checking all of them again. on-c* is the text colour inside that fill. */
+  --color-c1: #4790e8;
+  --color-c2: #5fc6e2;
+  --color-c3: #8a5fe0;
+  --color-c4: #bda8ef;
+  --color-c5: #38ada6;
+  --color-c6: #e6a54a;
+  --color-on-c1: #ffffff;
+  --color-on-c2: #171717;
+  --color-on-c3: #ffffff;
+  --color-on-c4: #171717;
+  --color-on-c5: #171717;
+  --color-on-c6: #171717;
+
+  /* Shape. density.css has the same values, and the bigger ones. */
+  --radius-mark: 4px; /* smaller than text: a checkbox, a logo, a bar in a chart. The same in every density */
+  --radius-chip: 6px;
+  --radius-inner: 7px; /* inside an 8px control */
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-dialog: 16px;
+
+  /* Elevation: only things that float or can be moved. Panels use lines. */
+  --shadow-thumb: 0 0 0 0.5px rgb(0 0 0 / 0.06), 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-knob: 0 0 0 1px rgb(0 0 0 / 0.16), 0 1px 3px rgb(0 0 0 / 0.25); /* a white handle, the same in both themes */
+  --shadow-pop: 0 0 0 1px rgb(0 0 0 / 0.08), 0 4px 4px rgb(0 0 0 / 0.03), 0 8px 8px rgb(0 0 0 / 0.03), 0 16px 16px rgb(0 0 0 / 0.03);
+
+  /* Layers: what covers what on the page. Inside one component, z-1 to z-30 is enough: it stays in there. */
+  --z-index-drawer: 40;
+  --z-index-overlay: 50;
+
+  /* Motion. ease-ui: something arrives or leaves. ease-move: something already on screen changes place or size.
+   * ease-sheet: something big comes in from the edge. Colour and hover changes use plain "ease". */
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-move: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --animate-pop: ui-pop 180ms var(--ease-ui);
+  --animate-pop-out: ui-pop-out 120ms var(--ease-ui) forwards;
+  --animate-fade: ui-fade 180ms ease-out;
+  --animate-fade-out: ui-fade-out 120ms ease-out forwards;
+  --animate-sheet: ui-sheet 300ms var(--ease-sheet);
+  --animate-sheet-out: ui-sheet-out 220ms var(--ease-sheet) forwards;
+  --animate-tick: ui-draw 160ms ease-out backwards;
+  --animate-slide: ui-slide 1.2s ease-in-out infinite;
+  --animate-loading: ui-loading 1.6s ease-in-out infinite;
+  --animate-travel: ui-travel 3s linear infinite;
+  /* Sideways, as far as --travel says. */
+  @keyframes ui-travel {
+    to {
+      transform: translateX(var(--travel));
+    }
+  }
+  @keyframes ui-pop {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+  }
+  @keyframes ui-fade {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes ui-pop-out {
+    to {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+  }
+  @keyframes ui-fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+  /* All the way from the edge it sits on. */
+  @keyframes ui-sheet {
+    from {
+      transform: translateX(calc(100% + 8px));
+    }
+  }
+  @keyframes ui-sheet-out {
+    to {
+      transform: translateX(calc(100% + 8px));
+    }
+  }
+  /* For paths with pathLength={1}. The dashes exist only while it runs. */
+  @keyframes ui-draw {
+    from {
+      stroke-dasharray: 1 1;
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dasharray: 1 1;
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes ui-slide {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(300%);
+    }
+  }
+  @keyframes ui-loading {
+    50% {
+      opacity: 0.45;
+    }
+  }
+}
+
+.dark {
+  --color-pop: #232323;
+  --color-picked: #1b2532;
+  --color-track: #262626;
+  --color-thumb: #3a3a3a;
+  --color-field: #262626;
+
+  --color-ink-strong: #fafafa;
+
+  --color-solid: #f0f0f0;
+  --color-solid-hover: #d6d6d6;
+
+  --color-accent-ink: #6db0ff;
+
+  --color-good: #46b553;
+  --color-good-soft: #16341f;
+  --color-good-ink: #5fd183;
+  --color-fair: #6d8df7;
+  --color-fair-soft: #14294a;
+  --color-fair-ink: #7db4ff;
+  --color-warn: #e5ae35;
+  --color-warn-soft: #392a0c;
+  --color-warn-ink: #f0b94b;
+  --color-bad: #f2555a;
+  --color-bad-soft: #3d1a17;
+  --color-bad-ink: #ff8a80;
+  --color-tick: #3f3f3f;
+  --color-scrim: rgb(0 0 0 / 0.6);
+
+  --color-c1: #4c80f4;
+  --color-c2: #38aec6;
+  --color-c3: #8453df;
+  --color-c4: #a88dd8;
+  --color-c5: #3da579;
+  --color-c6: #d18d27;
+
+  --shadow-thumb: 0 0 0 0.5px rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-pop: 0 0 0 1px rgb(255 255 255 / 0.08), 0 8px 16px rgb(0 0 0 / 0.3), 0 16px 32px rgb(0 0 0 / 0.25);
+}
+
+/* One focus ring everywhere. */
+@utility focus-ring {
+  outline: none;
+  &:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+}
+/* The same ring on the inside, for what touches its neighbours or the edge of a box that would cut it off. */
+@utility focus-ring-in {
+  outline: none;
+  &:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: -2px;
+  }
+}
+/* The same ring around a box, when what has the focus is an invisible input inside it. */
+@utility focus-ring-within {
+  &:has(:focus-visible) {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+}
+
+/* Room that is there but not used yet. */
+@utility bg-hatch {
+  background: repeating-linear-gradient(135deg, var(--color-line-strong) 0 1px, transparent 1px 6px);
+}
+
+/* A bar or segment: its size travels when the numbers change, its hover answers right away. */
+@utility chart-mark {
+  transition:
+    height 300ms var(--ease-move),
+    width 300ms var(--ease-move),
+    top 300ms var(--ease-move),
+    bottom 300ms var(--ease-move),
+    left 300ms var(--ease-move),
+    right 300ms var(--ease-move),
+    flex-grow 300ms var(--ease-move),
+    opacity 150ms ease,
+    filter 150ms ease;
+}
+
+/* The travel goes, the fades stay. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --animate-pop: ui-fade 160ms ease;
+    --animate-pop-out: ui-fade-out 120ms ease forwards;
+    --animate-sheet: ui-fade 160ms ease;
+    --animate-sheet-out: ui-fade-out 120ms ease forwards;
+    --animate-tick: none;
+    --animate-slide: ui-loading 1.6s ease-in-out infinite;
+  }
+}

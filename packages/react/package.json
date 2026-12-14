@@ -1,0 +1,64 @@
+{
+  "name": "@tinyui/react",
+  "version": "0.1.0",
+  "description": "React components for building applications, from forms and tables to onboarding and charts. Tailwind 4, light and dark.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "DESIGN.md"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./charts": "./src/charts/index.ts",
+    "./tokens.css": "./src/tokens.css",
+    "./parts.css": "./src/parts.css"
+  },
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./charts": {
+        "types": "./dist/charts/index.d.ts",
+        "default": "./dist/charts/index.js"
+      },
+      "./tokens.css": "./dist/tokens.css",
+      "./parts.css": "./dist/parts.css"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "prepack": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint src"
+  },
+  "peerDependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwindcss": "^4.1"
+  },
+  "dependencies": {
+    "cmdk": "^1.1.1",
+    "lucide-react": "^1.89.0",
+    "motion": "^12.23.24",
+    "radix-ui": "^1.8.4",
+    "react-day-picker": "^10.0.2",
+    "sonner": "^2.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5.9"
+  }
+}

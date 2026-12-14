@@ -1,0 +1,36 @@
+/* Density. Every size in the components is a number of --spacing steps or a type-* style, so these few values move all
+ * of them. Compact is the default: the numbers in DESIGN.md. Steps are whole pixels where
+ * it shows: a 32px button becomes 36, then 40. */
+:root,
+[data-density="compact"] {
+  --density: 1;
+  --type-plus: 0px;
+  --radius-chip: 6px;
+  --radius-inner: 7px;
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-dialog: 16px;
+}
+[data-density="compact"] {
+  --spacing: 0.25rem;
+}
+[data-density="comfortable"] {
+  --density: 1.125;
+  --spacing: 0.28125rem;
+  --type-plus: 1px;
+  --radius-chip: 7px;
+  --radius-inner: 8px;
+  --radius-control: 9px;
+  --radius-panel: 13px;
+  --radius-dialog: 17px;
+}
+[data-density="roomy"] {
+  --density: 1.25;
+  --spacing: 0.3125rem;
+  --type-plus: 2px;
+  --radius-chip: 7px;
+  --radius-inner: 9px;
+  --radius-control: 10px;
+  --radius-panel: 14px;
+  --radius-dialog: 18px;
+}

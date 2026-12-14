@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A "t" whose arm is one small piece. Stem, foot and piece are 13 thick and 4 apart, also round the bend. -->
+  <style>.tile { fill: #171717 } .mark { fill: #fff } @media (prefers-color-scheme: dark) { .tile { fill: #ededed } .mark { fill: #171717 } }</style>
+  <rect class="tile" width="64" height="64" rx="15.4"/>
+  <path class="mark" d="M17 15.5a3.5 3.5 0 0 1 3.5-3.5h6a3.5 3.5 0 0 1 3.5 3.5V31a8 8 0 0 0 8 8h5.5a3.5 3.5 0 0 1 3.5 3.5v6a3.5 3.5 0 0 1-3.5 3.5H34a17 17 0 0 1-17-17z"/>
+  <rect class="mark" x="34" y="22" width="13" height="13" rx="4"/>
+</svg>

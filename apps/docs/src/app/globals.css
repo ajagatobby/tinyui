@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@tinyui/react/tokens.css";
+
+/* Code samples carry both themes as variables. */
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+}
+.dark .shiki,
+.dark .shiki span {
+  color: var(--shiki-dark);
+}

@@ -1,0 +1,118 @@
+/* Scrollbars. `ScrollArea` draws its own bar over the content, so it takes no room. Everything that has to keep the
+ * browser's bar (a whole page, a text box) gets the same colours here. Rules: DESIGN.md.
+ * The colour is the text colour, see-through, so one value is right on every surface, light or dark. */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--color-ink) 28%, transparent) transparent;
+  }
+}
+
+@layer components {
+  .scroll-area {
+    position: relative;
+    isolation: isolate; /* the bar stays under whatever floats over this part of the page */
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+  }
+  .scroll-view {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    overflow: auto;
+    /* At the end it stops dead: no bounce that pulls a table and its header out of place, no swipe back to the last page. */
+    overscroll-behavior: none;
+  }
+  /* It hands the scrolling on only when there is somewhere to go: it has nothing to scroll up or down itself, or the box
+   * around it does. */
+  .scroll-area:not([data-y]) > .scroll-view,
+  .scroll-area[data-y] > .scroll-view .scroll-view {
+    overscroll-behavior-y: auto;
+  }
+  /* Only boxes with nothing else in them to focus: ScrollArea sets this. */
+  .scroll-view[data-reach]:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: -2px;
+  }
+  .scroll-bar {
+    display: none;
+  }
+}
+
+/* With a mouse or trackpad. Phones and high-contrast mode keep their own bars, which people there already know. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  @layer components {
+    .scroll-view {
+      scrollbar-width: none;
+    }
+    .scroll-bar {
+      position: absolute;
+      z-index: 40;
+      opacity: 0;
+      touch-action: none;
+      user-select: none;
+      transition: opacity 150ms ease;
+    }
+    .scroll-bar[data-axis="y"] {
+      top: var(--scroll-start, 0px);
+      right: 0;
+      bottom: 0;
+      width: 10px;
+    }
+    .scroll-bar[data-axis="x"] {
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 10px;
+    }
+    /* Only when there is more to see. With both, neither runs into the corner. */
+    .scroll-area[data-y] > .scroll-bar[data-axis="y"],
+    .scroll-area[data-x] > .scroll-bar[data-axis="x"] {
+      display: block;
+    }
+    .scroll-area[data-x][data-y] > .scroll-bar[data-axis="y"] {
+      bottom: 10px;
+    }
+    .scroll-area[data-x][data-y] > .scroll-bar[data-axis="x"] {
+      right: 10px;
+    }
+    /* Shown while it scrolls, while it is dragged, and while the pointer is in it. With one inside another, only the
+     * inner one answers to the pointer. */
+    .scroll-area[data-scrolling] > .scroll-bar,
+    .scroll-bar[data-drag],
+    .scroll-area:hover:not(:has(:is(.scroll-area[data-x], .scroll-area[data-y]):hover)) > .scroll-bar {
+      opacity: 1;
+    }
+    .scroll-thumb {
+      position: absolute;
+      border-radius: 3px;
+      background: color-mix(in srgb, var(--color-ink) 28%, transparent);
+      transition: background-color 150ms ease;
+    }
+    [data-axis="y"] > .scroll-thumb {
+      top: 4px;
+      right: 2px;
+      width: 6px;
+    }
+    [data-axis="x"] > .scroll-thumb {
+      bottom: 2px;
+      left: 4px;
+      height: 6px;
+    }
+    .scroll-bar:hover > .scroll-thumb {
+      background: color-mix(in srgb, var(--color-ink) 45%, transparent);
+    }
+    .scroll-bar[data-drag] > .scroll-thumb {
+      background: color-mix(in srgb, var(--color-ink) 60%, transparent);
+    }
+  }
+}
+
+@media print {
+  .scroll-bar {
+    display: none !important;
+  }
+}

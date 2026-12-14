@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb9ee"/><stop offset=".55" stop-color="#cfe2f8"/><stop offset="1" stop-color="#f6e4d2"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#fff6e2"/><stop offset=".35" stop-color="#ffe3b5" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9a6" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="42"/></filter>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#sky)"/>
+  <circle cx="860" cy="700" r="460" fill="url(#sun)"/>
+  <g filter="url(#soft)" fill="#fff">
+    <ellipse cx="250" cy="300" rx="330" ry="52" opacity=".6"/>
+    <ellipse cx="980" cy="210" rx="300" ry="38" opacity=".45"/>
+    <ellipse cx="560" cy="860" rx="640" ry="90" opacity=".55"/>
+  </g>
+</svg>
