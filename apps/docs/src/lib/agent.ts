@@ -68,14 +68,18 @@ export function componentText(doc: Doc, level = 1) {
 }
 
 /** Whole screens to start from. `file` is in src/components. */
-export const BLOCKS = [
+export const BLOCKS: { slug: string; name: string; file: string; summary: string; note?: string }[] = [
+  { slug: "chat", name: "Chat", file: "chat", summary: "A chat with an assistant: past chats, answers that write themselves and can be stopped, and working components inside an answer." },
+  { slug: "sign-in", name: "Sign-in", file: "sign-in", summary: "An email with a code, or a password, with every error.", note: "The picture beside it is `/art.svg` on this site. Use your own." },
+  { slug: "settings", name: "Settings", file: "settings", summary: "Profile with unsaved changes, notifications, team with invitations, plan with invoices, and security." },
+  { slug: "pricing", name: "Pricing", file: "pricing", summary: "Plans, a slider that finds the one that fits, a table to compare them, and questions." },
   { slug: "workspace", name: "Workspace", file: "workspace", summary: "A whole app screen: icon rail, sidebar, tabs, a table with a filter, and charts." },
   { slug: "stores", name: "List page", file: "stores", summary: "A list to search, filter and pick from, with a menu on every row." },
   { slug: "onboarding", name: "Onboarding", file: "store-setup", summary: "A setup in three steps, with the app filling in beside it." },
   { slug: "overview", name: "Dashboard", file: "overview", summary: "Headline numbers, charts and a period to pick." },
 ];
 
-export function blockText({ slug, name, file, summary }: (typeof BLOCKS)[number], level = 1) {
+export function blockText({ slug, name, file, summary, note }: (typeof BLOCKS)[number], level = 1) {
   const h = "#".repeat(level);
   const files = new Map<string, string>();
   const add = (path: string) => {
@@ -86,7 +90,7 @@ export function blockText({ slug, name, file, summary }: (typeof BLOCKS)[number]
     for (const [, next] of code.matchAll(/from "@\/([^"]+)"/g)) add(next);
   };
   add(`components/${file}`);
-  return [`${h} ${name}`, summary, `Page: ${SITE}/examples/${slug}`, "Copy these files and keep the `@/` paths, or change them to yours. The data is made up: put yours in its place.", ...[...files].map(([path, code]) => `${h}# ${path}\n\n${fence(code)}`)].join("\n\n");
+  return [`${h} ${name}`, summary, `Page: ${SITE}/examples/${slug}`, `Copy these files and keep the \`@/\` paths, or change them to yours. The data is made up: put yours in its place.${note ? ` ${note}` : ""}`, ...[...files].map(([path, code]) => `${h}# ${path}\n\n${fence(code)}`)].join("\n\n");
 }
 
 /** "Which component" of DESIGN.md, the one list that says what to use when. */
@@ -103,7 +107,7 @@ const intro = () => `# tinyui
 
 ## Install
 
-1. \`npm install tinyui-react\`
+1. \`npm install tinyui-react lucide-react\` (the icons in the examples and blocks come from lucide-react)
 2. In the main CSS file, after Tailwind:
 
    \`\`\`css

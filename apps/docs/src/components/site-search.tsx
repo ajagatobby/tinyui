@@ -1,7 +1,7 @@
 "use client";
 
 import { CommandMenu, DENSITIES, setDensity } from "tinyui-react";
-import { AppWindow, BookOpen, LayoutDashboard, LayoutGrid, Monitor, Moon, Palette, PanelsTopLeft, Rocket, Sun, Table2 } from "lucide-react";
+import { AppWindow, BookOpen, LayoutDashboard, LayoutGrid, LogIn, MessageCircle, Monitor, Moon, Palette, PanelsTopLeft, Rocket, SlidersHorizontal, Sun, Table2, Tag } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 import type { ReactNode } from "react";
@@ -11,10 +11,15 @@ export type NavDoc = { slug: string; name: string; group: string; summary: strin
 
 export const PAGES = [
   { href: "/components", label: "All components", icon: LayoutGrid },
+  { href: "/blocks", label: "All blocks", icon: PanelsTopLeft },
   { href: "/get-started", label: "Get started", icon: BookOpen },
   { href: "/foundations", label: "Foundations", icon: Palette },
 ];
 export const EXAMPLES = [
+  { href: "/examples/chat", label: "Chat", icon: MessageCircle },
+  { href: "/examples/sign-in", label: "Sign-in", icon: LogIn },
+  { href: "/examples/settings", label: "Settings", icon: SlidersHorizontal },
+  { href: "/examples/pricing", label: "Pricing", icon: Tag },
   { href: "/examples/workspace", label: "Workspace", icon: PanelsTopLeft },
   { href: "/examples/stores", label: "List page", icon: Table2 },
   { href: "/examples/onboarding", label: "Onboarding", icon: Rocket },
