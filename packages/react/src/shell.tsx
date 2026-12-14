@@ -38,8 +38,13 @@ export function Sidebar({ label = "Main", header, footer, children }: { label?: 
   );
 }
 
-/** Product name row. Give it `onClick` only when there is something to switch. */
-export function SidebarBrand({ logo, name, onClick }: { logo: ReactNode; name: string; onClick?: () => void }) {
+type BrandProps<E extends ElementType> = { as?: E; logo: ReactNode; name: string; onClick?: () => void } & Omit<ComponentPropsWithoutRef<E>, "as" | "children" | "onClick">;
+
+/** Product name row. With `href` the logo and the name are one link, and `as` takes the app's own link component. Give it
+ * `onClick` only when there is something to switch. */
+export function SidebarBrand<E extends ElementType = "a">({ as, logo, name, onClick, ...rest }: BrandProps<E>) {
+  const As: ElementType = as ?? "a";
+  const row = "focus-ring flex h-7 min-w-0 items-center gap-1.5 rounded-control px-2 hover:bg-selected";
   const inner = (
     <>
       {logo}
@@ -50,7 +55,9 @@ export function SidebarBrand({ logo, name, onClick }: { logo: ReactNode; name: s
   return (
     <div className="flex h-8 items-center justify-between">
       {onClick ? (
-        <button type="button" onClick={onClick} className="focus-ring flex h-7 min-w-0 items-center gap-1.5 rounded-control px-2 hover:bg-selected">{inner}</button>
+        <button type="button" onClick={onClick} className={row}>{inner}</button>
+      ) : "href" in rest ? (
+        <As className={row} {...rest}>{inner}</As>
       ) : (
         <span className="flex min-w-0 items-center gap-1.5 px-2">{inner}</span>
       )}

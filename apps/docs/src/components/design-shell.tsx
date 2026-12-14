@@ -33,7 +33,7 @@ export function DesignShell({ nav, children }: { nav: NavDoc[]; children: ReactN
           header={
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <SidebarBrand logo={<Link href="/" className="focus-ring rounded-chip"><img src="/icon.svg" alt="tinyui home" className="size-5 rounded-chip" /></Link>} name="tinyui" />
+              <SidebarBrand as={Link} href="/" aria-label="tinyui home" logo={<img src="/icon.svg" alt="" className="size-5 rounded-chip" />} name="tinyui" />
               <SiteSearch
                 nav={nav}
                 trigger={
