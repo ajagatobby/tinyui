@@ -1,9 +1,11 @@
-import { CopyButton, ScrollArea, TopBar } from "@tinyui/react";
+import { buttonClass, CopyButton, ScrollArea, TopBar } from "@tinyui/react";
 import { BookOpen } from "lucide-react";
 import type { Metadata } from "next";
+import { CopyPrompt } from "@/components/copy-prompt";
+import { PROMPT } from "@/lib/site";
 import { highlight } from "@/lib/source";
 
-export const metadata: Metadata = { title: "Get started", description: "Add the components to a React app in five steps." };
+export const metadata: Metadata = { title: "Get started", description: "Give it to your AI agent, or add it to a React app yourself in five steps." };
 
 const STEPS: { title: string; body: string; code: string; lang: "bash" | "css" | "tsx" }[] = [
   { title: "Install", body: "You need React 19 and Tailwind 4.", lang: "bash", code: "npm install @tinyui/react" },
@@ -76,8 +78,13 @@ export default function Page() {
       <TopBar icon={BookOpen} title="Get started" />
       <ScrollArea className="flex-1">
         <div className="mx-auto w-full max-w-4xl px-4 py-8 md:px-8 md:py-10">
-          <p className="max-w-2xl text-[15px] leading-6 text-ink">React components for building applications: forms, tables, menus, dialogs, onboarding and charts. Compact by default, with two roomier sizes. They are free to use, also in paid products.</p>
-          <ol className="mt-10 grid grid-cols-1 gap-10">{STEPS.map((s, i) => <Step key={s.title} {...s} n={i + 1} />)}</ol>
+          <p className="max-w-2xl text-[15px] leading-6 text-ink">Paste this into your agent, like Claude Code, Cursor or Codex, and say what you want to build. It installs tinyui, picks the components and reads their rules and code.</p>
+          <div className="mt-4 rounded-panel border border-line-strong p-5">
+            <p className="max-w-2xl type-text text-ink">{PROMPT}</p>
+            <div className="mt-4 flex flex-wrap gap-2"><CopyPrompt variant="primary" size="lg" /><a href="/llms.txt" className={buttonClass("soft", "lg")}>See what it reads</a></div>
+          </div>
+          <h2 className="mt-14 type-page text-ink-strong">Or do it yourself</h2>
+          <ol className="mt-8 grid grid-cols-1 gap-10">{STEPS.map((s, i) => <Step key={s.title} {...s} n={i + 1} />)}</ol>
           <ul className="mt-10 grid grid-cols-1 gap-10 border-t border-line pt-10">{MORE.map((s) => <Step key={s.title} {...s} />)}</ul>
         </div>
       </ScrollArea>

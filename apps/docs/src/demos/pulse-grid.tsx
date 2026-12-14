@@ -23,7 +23,7 @@ export function Basic() {
   return (
     <div ref={box} className="grid">
       <ChartPanel title="Orders right now" actions={<IconButton icon={on ? Pause : Play} label={on ? "Pause" : "Play"} onClick={() => setOn(!on)} className="-mr-1" />}>
-        <p className="-mt-2 mb-4"><RollingNumber value={(START + orders).toLocaleString("en-US")} className="type-figure text-ink-strong" /><span className="ml-2 type-control text-ink-3">today</span></p>
+        <p className="-mt-2 mb-4"><RollingNumber value={(START + orders).toLocaleString("en-US")} className="type-figure text-ink-strong" /><span className="ml-2 type-control text-ink-3">this year</span></p>
         <PulseGrid beat={orders} label="A ripple for every new order" height={234} />
       </ChartPanel>
     </div>

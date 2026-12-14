@@ -248,7 +248,7 @@ Keep the package free of Next.js imports and app data: pass the link in (`<Sideb
 
 ## Share image
 
-`apps/docs/src/app/opengraph-image.png` is a photo of `/og`, which draws real components on the grid of `/components`. After
+`apps/docs/src/app/opengraph-image.png` is a photo of `/og`, which draws the headline beside real components. After
 changing a component it shows, take it again with `pnpm dev` running:
 
 ```sh

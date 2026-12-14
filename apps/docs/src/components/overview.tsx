@@ -19,7 +19,7 @@ export function Overview() {
   const [range, setRange] = useState<DateRange>();
   return (
     <>
-      <TopBar icon={LayoutDashboard} parent="Examples" title="Dashboard" badge={<span className="flex max-sm:hidden"><Badge>Sample data</Badge></span>}>
+      <TopBar icon={LayoutDashboard} parent="Blocks" title="Dashboard" badge={<span className="flex max-sm:hidden"><Badge>Sample data</Badge></span>}>
         <DateRangePicker label="Period" placeholder="All time" value={range} onChange={setRange} presets={[{ label: "Last 7 days", range: back(7) }, { label: "Last 30 days", range: back(30) }, { label: "Last 90 days", range: back(90) }]} />
         <span className="flex max-sm:hidden"><Button icon={Download}>Export</Button></span>
       </TopBar>

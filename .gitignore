@@ -12,3 +12,4 @@ next-env.d.ts
 
 # The open copy, when it is made inside this folder
 /.open/
+.wrangler/

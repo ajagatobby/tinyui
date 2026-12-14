@@ -151,7 +151,7 @@ export const DOCS: Doc[] = [
     slug: "onboarding",
     name: "Onboarding",
     group: "Onboarding",
-    summary: "One question per screen, with the product filling in beside it. A full three-step setup is under Examples.",
+    summary: "One question per screen, with the product filling in beside it. A full three-step setup is under Blocks.",
     rules: ["Ask one thing per step, and three or four steps at most.", "The title says what to do. The grey half says why, in one sentence.", "Let people go back, and skip anything that can wait.", "The preview is optional. Use it only when the answer really shows up in the product."],
     examples: [
       { title: "With a live preview", note: "Type a name and it appears in the sidebar. The preview needs about 770px of room.", flush: true, Demo: ["WithPreview", Onboarding.WithPreview] },

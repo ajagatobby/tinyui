@@ -4,6 +4,7 @@ import { ThemeProvider } from "next-themes";
 import { Geist_Mono, Inter } from "next/font/google";
 import type { ReactNode } from "react";
 import { DesignShell } from "@/components/design-shell";
+import { SITE } from "@/lib/site";
 import { DOCS } from "@/registry";
 import "./globals.css";
 
@@ -11,13 +12,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], axes: ["opsz"], display: "swap", variable: "--font-inter" });
 const mono = Geist_Mono({ subsets: ["latin"], display: "swap", variable: "--font-geist-mono" });
 
-// Links to the share image need the full address. Vercel gives it at build time.
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-
 export const metadata: Metadata = {
-  metadataBase: new URL(host ? `https://${host}` : "http://localhost:3010"),
-  title: { default: "tinyui: React components for building applications", template: "%s | tinyui" },
-  description: "React components for building applications: forms, tables, menus, dialogs, onboarding and charts. Every one live, with its code.",
+  metadataBase: new URL(SITE),
+  title: { default: "tinyui: premium UI for your AI agent", template: "%s | tinyui" },
+  description: "Open source React components and blocks for your AI agent to build with: forms, tables, dialogs, calendars, onboarding and charts. Every one live, with its code.",
   // No title or description here: each page's own are used. The picture is opengraph-image.png.
   openGraph: { type: "website", siteName: "tinyui" },
   twitter: { card: "summary_large_image" },

@@ -9,7 +9,7 @@ import { useEffect, type ReactNode } from "react";
 import { SUBJECTS } from "@/components/foundations/tokens";
 import { EXAMPLES, PAGES, SiteSearch, type NavDoc } from "@/components/site-search";
 
-/** The only examples that are shown inside the docs. The others bring their own sidebar, or have none. */
+/** The only blocks that are shown inside the docs. The others bring their own sidebar, or have none. */
 const IN_SHELL = ["/examples/overview", "/examples/stores"];
 
 export function DesignShell({ nav, children }: { nav: NavDoc[]; children: ReactNode }) {
@@ -68,7 +68,7 @@ export function DesignShell({ nav, children }: { nav: NavDoc[]; children: ReactN
               {SUBJECTS.map((s) => <SidebarItem key={s.slug} as={Link} href={`/foundations/${s.slug}`} label={s.name} selected={path === `/foundations/${s.slug}`} />)}
             </SidebarTree>
           </SidebarGroup>
-          <SidebarGroup label="Examples">
+          <SidebarGroup label="Blocks">
             {EXAMPLES.map((p) => <SidebarItem key={p.href} as={Link} href={p.href} icon={p.icon} label={p.label} selected={path === p.href} />)}
           </SidebarGroup>
           {groups.map((g) => (

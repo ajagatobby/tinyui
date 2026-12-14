@@ -1,4 +1,4 @@
-/* React components for building applications. Rules: DESIGN.md. Charts: "@tinyui/react/charts". */
+/* Premium UI for your AI agent. Rules: DESIGN.md. Charts: "@tinyui/react/charts". */
 export { cn } from "./cn.ts";
 export { DENSITIES, Density, setDensity, type DensityValue } from "./density.tsx";
 export { DensityScript } from "./density-script.tsx";

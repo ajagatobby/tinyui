@@ -1,9 +1,12 @@
 # tinyui
 
-![tinyui: React components](./apps/docs/src/app/opengraph-image.png)
+[![tinyui: premium UI for your AI agent](./apps/docs/src/app/opengraph-image.png)](https://tinyui.pages.dev)
 
-React components for building applications. Buttons, fields, tables, menus, dialogs, navigation, onboarding and more
-than 30 charts. Light and dark, three densities, reduced motion. Tailwind 4 and React 19. MIT.
+**[tinyui.pages.dev](https://tinyui.pages.dev)**: every component live, with its code.
+
+Open source premium UI components and blocks for your AI agent to build with. Forms, tables, menus, dialogs,
+navigation, calendars, onboarding and more than 30 charts. Light and dark, three sizes, reduced motion. React 19 and
+Tailwind 4. MIT.
 
 - `packages/react`: the components, [`@tinyui/react`](./packages/react/README.md)
 - `apps/docs`: the site that shows every component live, with its code
@@ -14,7 +17,11 @@ pnpm install
 pnpm dev     # http://localhost:3010
 ```
 
-The package is not on npm yet. Until it is, clone this repo and run the site to try every component and copy its code.
+## With your agent
+
+Give your agent https://tinyui.pages.dev/llms.txt. It says how to install the package, which component to
+use when, and links to a plain text page for each one, with its rules, types and code. The package is not on npm yet, so
+that file also says how to build it from here.
 
 Found a bug or missing something? Open an issue with what you expected and what happened. We make changes in our own
 repo and copy them here, so a pull request is applied there first and comes back with the next update.

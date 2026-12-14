@@ -1,6 +1,7 @@
 import { Badge, ScrollArea, TopBar } from "@tinyui/react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { CopyPrompt } from "@/components/copy-prompt";
 import { ExampleBox } from "@/components/example-box";
 import { demoSource, highlight } from "@/lib/source";
 import { DOCS } from "@/registry";
@@ -16,7 +17,7 @@ const find = async (params: Props["params"]) => {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = await find(params);
-  return { title: doc?.name, description: doc?.summary };
+  return { title: doc?.name, description: doc?.summary, alternates: { types: { "text/markdown": `/${doc?.slug}.md` } } };
 }
 
 export default async function Page({ params }: Props) {
@@ -30,7 +31,7 @@ export default async function Page({ params }: Props) {
   );
   return (
     <>
-      <TopBar parent={doc.group} title={doc.name} badge={doc.isNew && <Badge tone="fair">New</Badge>} />
+      <TopBar parent={doc.group} title={doc.name} badge={doc.isNew && <Badge tone="fair">New</Badge>}><CopyPrompt name={doc.name} path={`/${doc.slug}`} /></TopBar>
       <ScrollArea className="flex-1">
         <div className="mx-auto w-full max-w-4xl px-4 py-8 md:px-8 md:py-10">
           <p className="max-w-2xl text-[15px] leading-6 text-ink">{doc.summary}</p>

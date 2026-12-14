@@ -1,49 +1,70 @@
 "use client";
 
-import { Button, CheckCards, Score, SegmentedTabs, TaskList, type Task } from "@tinyui/react";
-import { CreditCard, Plus } from "lucide-react";
+import { Avatar, Badge, Button, CodeInput, ColorPicker, RadioGroup, SegmentedTabs, SettingRow, Status, Switch, TaskList, type Hue } from "@tinyui/react";
+import { DayDial } from "@tinyui/react/charts";
+import type { ReactNode } from "react";
 
 const none = () => {};
-const TASKS: Task[] = [
-  { id: "1", label: "Design the sign-up page", note: "Today" },
-  { id: "2", label: "Add a search", note: "Thu" },
-  { id: "3", label: "Invite the team", note: "Fri" },
-  { id: "4", label: "Pick the colours", done: true },
-  { id: "5", label: "Set up the project", done: true },
-];
+const VISITS = Array.from({ length: 96 }, (_, i) => Math.max(1, Math.round(Math.exp(-((i / 4 - 12.5) ** 2) / 5) * 9 + Math.exp(-((i / 4 - 20) ** 2) / 7) * 19 + ((i * 7) % 5))));
+const WORK: [title: string, area: string, hue: Hue, who: string][] = [["Sign-up page", "Design", 3, "Lena Vogt"], ["Faster search", "Build", 6, "Sam Reyes"]];
 
-/** The grid of the components page with the real components in it. They are zoomed because chat apps show this at about a
- * third of its size, where 13px text would be unreadable. */
-export function OgBoard() {
+const Card = ({ title, children }: { title?: string; children: ReactNode }) => (
+  <div className="rounded-dialog border border-line bg-pop p-5">
+    {title && <p className="mb-4 type-control text-ink">{title}</p>}
+    {children}
+  </div>
+);
+
+/** The two columns of cards. */
+export function OgCards() {
   return (
-    <div className="dark grid h-[630px] w-[1200px] grid-rows-[420px_210px] overflow-hidden bg-raised text-ink">
-      <div className="grid grid-cols-[600px_600px] border-b border-line-strong">
-        <div className="flex flex-col justify-between border-r border-line-strong p-14">
-          <p className="flex items-center gap-3.5 text-[30px] leading-10 font-medium tracking-[-0.02em] text-ink-strong">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/icon.svg" alt="" className="size-10 rounded-[10px]" />
-            tinyui
-          </p>
-          <h1 className="-ml-1.5 font-display text-[88px] leading-[84px] font-medium tracking-[-0.05em] text-ink-strong" style={{ fontVariationSettings: '"opsz" 32' }}>
-            React
-            <br />
-            components
-          </h1>
-        </div>
-        <div className="flex flex-col justify-center px-10">
-          <div className="[zoom:1.6]">
-            <TaskList label="Tasks" tasks={TASKS} onToggle={none} />
+    <div className="flex gap-4">
+      <div className="-mt-20 grid w-66 grid-cols-1 content-start [zoom:1.1] gap-4">
+        <Card><ColorPicker label="Colour" value="#7c3aed" onChange={none} presets={["#7c3aed", "#1668d0", "#1f6f6a"].map((value) => ({ name: value, value }))} /></Card>
+        <Card title="Pottery for two">
+          <SegmentedTabs fill label="Day" value="17" onChange={none} options={["16", "17", "18"].map((value) => ({ value, label: `${value} Dec` }))} />
+          <RadioGroup label="Time" value="14:00" onChange={none} className="my-4" options={["10:00", "14:00"].map((value) => ({ value, label: value }))} />
+          <Button variant="primary" size="lg" className="w-full">Book</Button>
+        </Card>
+        <Card title="Tell me about">{["New messages", "Mentions"].map((t) => <SettingRow key={t} title={t}><Switch aria-label={t} checked /></SettingRow>)}</Card>
+      </div>
+      <div className="-mt-13 grid w-66 grid-cols-1 content-start [zoom:1.1] gap-4">
+        <div className="rounded-dialog border border-line bg-pop p-3">
+          <p className="mb-2 px-1 type-control text-ink"><Status tone="fair">Doing</Status></p>
+          <div className="grid gap-2">
+            {WORK.map(([title, area, hue, who]) => (
+              <div key={title} className="rounded-control border border-line bg-raised p-2.5">
+                <p className="type-control text-ink">{title}</p>
+                <p className="mt-3 flex items-center justify-between"><Badge hue={hue}>{area}</Badge><Avatar size="sm" name={who} /></p>
+              </div>
+            ))}
           </div>
         </div>
+        <Card title="Visits today"><div className="-mx-2 -my-3"><DayDial label="Visits" values={VISITS} /></div></Card>
+        <Card title="Before you open"><TaskList label="Tasks" onToggle={none} tasks={[{ id: "1", label: "Invite the team" }, { id: "2", label: "Pick the colours" }]} /></Card>
+        <Card><CodeInput value="418" onChange={none} /></Card>
       </div>
-      <div className="grid grid-cols-[300px_300px_600px]">
-        <div className="grid place-items-center border-r border-line-strong"><div className="[zoom:1.75]"><Button variant="primary" icon={Plus}>New project</Button></div></div>
-        <div className="grid place-items-center border-r border-line-strong"><div className="type-control [zoom:2]"><Score value={99} /></div></div>
-        <div className="flex items-center justify-between px-10">
-          <div className="[zoom:1.55]"><CheckCards label="Tools" value={["checkout"]} onChange={none} className="w-[176px]" options={[{ value: "checkout", label: "Checkout", body: "Your pay page", icon: CreditCard }]} /></div>
-          <div className="[zoom:1.55]"><SegmentedTabs label="View" value="board" onChange={none} options={[{ value: "list", label: "List" }, { value: "board", label: "Board" }]} /></div>
+    </div>
+  );
+}
+
+/** What a shared link shows: the headline, and real components running off the top and the bottom. They are zoomed because chat
+ * apps show this at about a third of its size, where 13px text would be unreadable. */
+export function OgBoard() {
+  return (
+    <div className="dark relative h-[630px] w-[1200px] overflow-hidden bg-canvas text-ink">
+      <div className="absolute inset-y-0 left-16 flex w-[510px] flex-col justify-between py-16">
+        <p className="flex items-center gap-4 text-[34px] leading-10 font-medium tracking-[-0.02em] text-ink-strong">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/icon.svg" alt="" className="size-13" />
+          tinyui
+        </p>
+        <div>
+          <h1 className="-ml-1 font-display text-[88px] leading-[88px] font-medium tracking-[-0.04em] text-ink-strong" style={{ fontVariationSettings: '"opsz" 32' }}>Premium UI for your AI agent</h1>
+          <p className="mt-7 text-[28px] leading-9 tracking-[-0.01em] text-ink-2">100+ components and blocks.<br />Free and open source.</p>
         </div>
       </div>
+      <div className="absolute top-0 right-10"><OgCards /></div>
     </div>
   );
 }

@@ -179,7 +179,7 @@ export function CellGrid({ columns, rows, onChange, label, className }: { column
             <span>Sum <RollingNumber value={full.format(sum)} className="text-ink" /></span>
           </>
         ) : (
-          <span className="mr-auto max-sm:hidden">Type to fill a cell. Drag over several to add them up.</span>
+          <span className="mr-auto truncate"><span className="max-sm:hidden">Type to fill a cell. </span>Drag over several to add them up.</span>
         )}
       </div>
     </div>
