@@ -1,7 +1,7 @@
 "use client";
 
 import { CommandMenu, DENSITIES, setDensity } from "tinyui-react";
-import { AppWindow, BookOpen, LayoutDashboard, LayoutGrid, LogIn, MessageCircle, Monitor, Moon, Palette, PanelsTopLeft, Rocket, SlidersHorizontal, Sun, Table2, Tag } from "lucide-react";
+import { AppWindow, BookOpen, LayoutDashboard, LayoutGrid, LogIn, Monitor, Moon, Palette, PanelsTopLeft, Rocket, SlidersHorizontal, Sun, Table2, Tag } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 import type { ReactNode } from "react";
@@ -16,7 +16,6 @@ export const PAGES = [
   { href: "/foundations", label: "Foundations", icon: Palette },
 ];
 export const EXAMPLES = [
-  { href: "/examples/chat", label: "Chat", icon: MessageCircle },
   { href: "/examples/sign-in", label: "Sign-in", icon: LogIn },
   { href: "/examples/settings", label: "Settings", icon: SlidersHorizontal },
   { href: "/examples/pricing", label: "Pricing", icon: Tag },

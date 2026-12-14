@@ -69,7 +69,6 @@ export function componentText(doc: Doc, level = 1) {
 
 /** Whole screens to start from. `file` is in src/components. */
 export const BLOCKS: { slug: string; name: string; file: string; summary: string; note?: string }[] = [
-  { slug: "chat", name: "Chat", file: "chat", summary: "A chat with an assistant: past chats, answers that write themselves and can be stopped, and working components inside an answer." },
   { slug: "sign-in", name: "Sign-in", file: "sign-in", summary: "An email with a code, or a password, with every error.", note: "The picture beside it is `/art.svg` on this site. Use your own." },
   { slug: "settings", name: "Settings", file: "settings", summary: "Profile with unsaved changes, notifications, team with invitations, plan with invoices, and security." },
   { slug: "pricing", name: "Pricing", file: "pricing", summary: "Plans, a slider that finds the one that fits, a table to compare them, and questions." },

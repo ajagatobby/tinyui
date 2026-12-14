@@ -3,7 +3,6 @@ import { PanelsTopLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Chat } from "@/components/chat";
 import { CopyPrompt } from "@/components/copy-prompt";
 import { Overview } from "@/components/overview";
 import { Pricing } from "@/components/pricing";
@@ -14,10 +13,9 @@ import { Stores } from "@/components/stores";
 import { Workspace } from "@/components/workspace";
 import { BLOCKS } from "@/lib/agent";
 
-export const metadata: Metadata = { title: "All blocks", description: "Whole screens to start from: chat, sign-in, settings, pricing and more. Open one to try it, or copy it for your agent." };
+export const metadata: Metadata = { title: "All blocks", description: "Whole screens to start from: sign-in, settings, pricing and more. Open one to try it, or copy it for your agent." };
 
 const SHOW: Record<string, ReactNode> = {
-  chat: <Chat />,
   "sign-in": <SignIn />,
   settings: <Settings />,
   pricing: <Pricing />,
