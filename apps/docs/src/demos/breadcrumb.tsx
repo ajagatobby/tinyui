@@ -1,6 +1,6 @@
 "use client";
 
-import { Breadcrumb } from "@tinyui/react";
+import { Breadcrumb } from "tinyui-react";
 import Link from "next/link";
 
 export function Basic() {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Swap } from "@tinyui/react";
+import { Button, Swap } from "tinyui-react";
 import { Bell, BellOff } from "lucide-react";
 import { useState } from "react";
 

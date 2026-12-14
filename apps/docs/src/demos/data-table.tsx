@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge, DataTable, EntityIcon, NameCell, Score, Status, type DataColumn, type DataRow } from "@tinyui/react";
+import { Badge, DataTable, EntityIcon, NameCell, Score, Status, type DataColumn, type DataRow } from "tinyui-react";
 import { SHOPS } from "./sample";
 
 const USD = { style: "currency", currency: "USD", maximumFractionDigits: 0 } as const;

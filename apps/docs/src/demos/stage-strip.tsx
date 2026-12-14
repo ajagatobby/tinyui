@@ -1,6 +1,6 @@
 "use client";
 
-import { StageStrip, type Stage } from "@tinyui/react";
+import { StageStrip, type Stage } from "tinyui-react";
 import { useState } from "react";
 
 const STAGES: Stage[] = [

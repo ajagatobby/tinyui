@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge, Button, CheckCards, DENSITIES, Density, Field, Fields, Input, Menu, SegmentedTabs, Select, Switch, type DensityValue } from "@tinyui/react";
+import { Badge, Button, CheckCards, DENSITIES, Density, Field, Fields, Input, Menu, SegmentedTabs, Select, Switch, type DensityValue } from "tinyui-react";
 import { CreditCard, MoreHorizontal, Pencil, Store } from "lucide-react";
 import { useState } from "react";
 

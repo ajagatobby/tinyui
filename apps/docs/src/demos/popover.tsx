@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Checkbox, Field, Fields, MultiSelect, Popover, PopoverClose, Slider } from "@tinyui/react";
+import { Button, Checkbox, Field, Fields, MultiSelect, Popover, PopoverClose, Slider } from "tinyui-react";
 import { ListFilter, Share2 } from "lucide-react";
 import { useState } from "react";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { AppPreview, Avatar, Button, CheckCards, Field, Input, LogoPicker, MotionList, Onboarding, OnboardingStep } from "@tinyui/react";
+import { AppPreview, Avatar, Button, CheckCards, Field, Input, LogoPicker, MotionList, Onboarding, OnboardingStep } from "tinyui-react";
 import { ChartColumn, CircleUser, CreditCard, House, Inbox, Package, Repeat, Settings, ShieldAlert, ShoppingCart, TrendingUp, Users, X } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";

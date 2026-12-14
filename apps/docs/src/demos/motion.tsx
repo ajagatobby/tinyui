@@ -1,7 +1,7 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
-import { ChartPanel, StackedColumns } from "@tinyui/react/charts";
+import { SegmentedTabs } from "tinyui-react";
+import { ChartPanel, StackedColumns } from "tinyui-react/charts";
 import { useState } from "react";
 
 export function ChartChange() {

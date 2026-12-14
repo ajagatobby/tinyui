@@ -1,6 +1,6 @@
 "use client";
 
-import { RollingNumber, SegmentedTabs } from "@tinyui/react";
+import { RollingNumber, SegmentedTabs } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

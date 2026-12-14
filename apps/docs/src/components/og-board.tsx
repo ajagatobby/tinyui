@@ -1,7 +1,7 @@
 "use client";
 
-import { Avatar, Badge, Button, CodeInput, ColorPicker, RadioGroup, SegmentedTabs, SettingRow, Status, Switch, TaskList, type Hue } from "@tinyui/react";
-import { DayDial } from "@tinyui/react/charts";
+import { Avatar, Badge, Button, CodeInput, ColorPicker, RadioGroup, SegmentedTabs, SettingRow, Status, Switch, TaskList, type Hue } from "tinyui-react";
+import { DayDial } from "tinyui-react/charts";
 import type { ReactNode } from "react";
 
 const none = () => {};

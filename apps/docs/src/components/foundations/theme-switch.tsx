@@ -1,6 +1,6 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
+import { SegmentedTabs } from "tinyui-react";
 import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useDark } from "./measure";

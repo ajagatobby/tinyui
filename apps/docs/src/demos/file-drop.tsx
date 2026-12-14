@@ -1,6 +1,6 @@
 "use client";
 
-import { FileDrop, Progress } from "@tinyui/react";
+import { FileDrop, Progress } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

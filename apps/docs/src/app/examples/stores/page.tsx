@@ -1,4 +1,4 @@
-import { Badge, TopBar } from "@tinyui/react";
+import { Badge, TopBar } from "tinyui-react";
 import { Table2 } from "lucide-react";
 import type { Metadata } from "next";
 import { CopyPrompt } from "@/components/copy-prompt";

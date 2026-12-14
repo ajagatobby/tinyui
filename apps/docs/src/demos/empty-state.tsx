@@ -1,4 +1,4 @@
-import { Button, EmptyState } from "@tinyui/react";
+import { Button, EmptyState } from "tinyui-react";
 import { Inbox, Plus, SearchX } from "lucide-react";
 
 export function FirstUse() {

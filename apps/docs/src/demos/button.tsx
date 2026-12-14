@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, IconButton, toast } from "@tinyui/react";
+import { Button, IconButton, toast } from "tinyui-react";
 import { Download, Plus, RefreshCw, Trash2 } from "lucide-react";
 import { useState } from "react";
 

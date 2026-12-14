@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar, Details, HoverCard } from "@tinyui/react";
+import { Avatar, Details, HoverCard } from "tinyui-react";
 
 export function Basic() {
   return (

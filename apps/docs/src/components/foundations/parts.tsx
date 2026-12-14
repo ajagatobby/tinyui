@@ -1,6 +1,6 @@
 "use client";
 
-import { cn, DENSITIES, SegmentedTabs, Swap, type DensityValue } from "@tinyui/react";
+import { cn, DENSITIES, SegmentedTabs, Swap, type DensityValue } from "tinyui-react";
 import { Check, Copy } from "lucide-react";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { useMeasure } from "./measure";

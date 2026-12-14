@@ -1,7 +1,7 @@
 "use client";
 
-import { PanelGrid } from "@tinyui/react";
-import { ChartPanel, Gauge } from "@tinyui/react/charts";
+import { PanelGrid } from "tinyui-react";
+import { ChartPanel, Gauge } from "tinyui-react/charts";
 
 export function Basic() {
   return (

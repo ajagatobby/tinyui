@@ -1,6 +1,6 @@
 "use client";
 
-import { SidebarGroup, SidebarItem, SidebarTree } from "@tinyui/react";
+import { SidebarGroup, SidebarItem, SidebarTree } from "tinyui-react";
 import { House, Inbox, Package, RotateCcw, Scale, Store, Truck, Users } from "lucide-react";
 import { useState } from "react";
 

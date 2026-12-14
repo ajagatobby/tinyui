@@ -1,6 +1,6 @@
 "use client";
 
-import { SplitButton, toast } from "@tinyui/react";
+import { SplitButton, toast } from "tinyui-react";
 import { CalendarClock, Download, FileText, Send } from "lucide-react";
 
 export function Basic() {

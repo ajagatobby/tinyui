@@ -1,4 +1,4 @@
-import { ScrollArea, TopBar } from "@tinyui/react";
+import { ScrollArea, TopBar } from "tinyui-react";
 import { Palette } from "lucide-react";
 import type { Metadata } from "next";
 import { MakeItYours } from "@/components/foundations/make-it-yours";

@@ -1,6 +1,6 @@
 "use client";
 
-import { Sparkline } from "@tinyui/react/charts";
+import { Sparkline } from "tinyui-react/charts";
 
 export function Basic() {
   const up = [20, 24, 22, 28, 27, 33, 31, 36, 40, 38, 45, 49];

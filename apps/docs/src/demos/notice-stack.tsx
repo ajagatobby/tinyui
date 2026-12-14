@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, NoticeStack, type Notice } from "@tinyui/react";
+import { Button, NoticeStack, type Notice } from "tinyui-react";
 import { CircleCheck, CreditCard, TriangleAlert } from "lucide-react";
 import { useState } from "react";
 

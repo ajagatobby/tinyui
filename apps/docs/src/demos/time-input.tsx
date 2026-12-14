@@ -1,6 +1,6 @@
 "use client";
 
-import { Field, TimeInput } from "@tinyui/react";
+import { Field, TimeInput } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, ShareBar } from "@tinyui/react/charts";
+import { ChartPanel, ShareBar } from "tinyui-react/charts";
 
 export function Basic() {
   return (

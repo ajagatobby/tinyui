@@ -1,6 +1,6 @@
 "use client";
 
-import { Details, Tabs } from "@tinyui/react";
+import { Details, Tabs } from "tinyui-react";
 import { ChartPie, Package, Users } from "lucide-react";
 
 export function Basic() {

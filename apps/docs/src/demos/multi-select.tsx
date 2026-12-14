@@ -1,6 +1,6 @@
 "use client";
 
-import { MultiSelect } from "@tinyui/react";
+import { MultiSelect } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

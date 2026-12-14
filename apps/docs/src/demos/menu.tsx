@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, IconButton, Menu } from "@tinyui/react";
+import { Button, IconButton, Menu } from "tinyui-react";
 import { Columns3, Copy, Download, Ellipsis, Eye, Mail, Pause } from "lucide-react";
 import { useState } from "react";
 

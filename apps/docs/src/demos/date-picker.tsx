@@ -1,6 +1,6 @@
 "use client";
 
-import { DatePicker, DateRangePicker, type DateRange } from "@tinyui/react";
+import { DatePicker, DateRangePicker, type DateRange } from "tinyui-react";
 import { useState } from "react";
 
 export function Single() {

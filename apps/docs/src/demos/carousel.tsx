@@ -1,7 +1,7 @@
 "use client";
 
-import { Carousel, EntityIcon } from "@tinyui/react";
-import { Sparkline } from "@tinyui/react/charts";
+import { Carousel, EntityIcon } from "tinyui-react";
+import { Sparkline } from "tinyui-react/charts";
 import { SHOPS } from "./sample";
 
 export function Basic() {

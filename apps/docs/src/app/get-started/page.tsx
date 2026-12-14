@@ -1,4 +1,4 @@
-import { buttonClass, CopyButton, ScrollArea, TopBar } from "@tinyui/react";
+import { buttonClass, CopyButton, ScrollArea, TopBar } from "tinyui-react";
 import { BookOpen } from "lucide-react";
 import type { Metadata } from "next";
 import { CopyPrompt } from "@/components/copy-prompt";
@@ -8,8 +8,8 @@ import { highlight } from "@/lib/source";
 export const metadata: Metadata = { title: "Get started", description: "Give it to your AI agent, or add it to a React app yourself in five steps." };
 
 const STEPS: { title: string; body: string; code: string; lang: "bash" | "css" | "tsx" }[] = [
-  { title: "Install", body: "You need React 19 and Tailwind 4.", lang: "bash", code: "npm install @tinyui/react" },
-  { title: "Add the styles", body: "In your main CSS file, after Tailwind. This brings the colours, the text styles and the classes the components use.", lang: "css", code: `@import "tailwindcss";\n@import "@tinyui/react/tokens.css";` },
+  { title: "Install", body: "You need React 19 and Tailwind 4.", lang: "bash", code: "npm install tinyui-react" },
+  { title: "Add the styles", body: "In your main CSS file, after Tailwind. This brings the colours, the text styles and the classes the components use.", lang: "css", code: `@import "tailwindcss";\n@import "tinyui-react/tokens.css";` },
   {
     title: "Load the fonts",
     body: "Inter for text and Geist Mono for codes. Inter needs its opsz axis: titles and big numbers use it. This is how it looks in Next.js.",
@@ -23,7 +23,7 @@ const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });`
     title: "Wrap your app",
     body: "UIProvider holds the toasts, the tooltip timing and the reduced motion setting.",
     lang: "tsx",
-    code: `import { UIProvider } from "@tinyui/react";
+    code: `import { UIProvider } from "tinyui-react";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -39,8 +39,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     title: "Use a component",
     body: "Charts have their own import, so a page without charts does not load them.",
     lang: "tsx",
-    code: `import { Button } from "@tinyui/react";
-import { Stat } from "@tinyui/react/charts";
+    code: `import { Button } from "tinyui-react";
+import { Stat } from "tinyui-react/charts";
 
 export default function Page() {
   return (

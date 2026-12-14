@@ -1,6 +1,6 @@
 "use client";
 
-import { AppPreview, CodeInput, Field, Input, LogoPicker, Onboarding, OnboardingStep, RadioGroup } from "@tinyui/react";
+import { AppPreview, CodeInput, Field, Input, LogoPicker, Onboarding, OnboardingStep, RadioGroup } from "tinyui-react";
 import { House, Inbox, Package, Settings, Store, Users } from "lucide-react";
 import { useState } from "react";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { cn, ENTER, EXIT, MotionList, MOVE, RollingNumber, Button } from "@tinyui/react";
+import { cn, ENTER, EXIT, MotionList, MOVE, RollingNumber, Button } from "tinyui-react";
 import { motion, useReducedMotion, type Transition } from "motion/react";
 import { useState, type CSSProperties, type ReactNode } from "react";
 import { ANIMATIONS, CURVES, SPRINGS, TIMES, type Token } from "./tokens";

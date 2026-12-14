@@ -1,6 +1,6 @@
 "use client";
 
-import { CodeInput } from "@tinyui/react";
+import { CodeInput } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

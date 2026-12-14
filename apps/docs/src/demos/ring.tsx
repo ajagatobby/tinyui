@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Ring } from "@tinyui/react";
+import { Button, Ring } from "tinyui-react";
 import { Minus, Plus } from "lucide-react";
 import { useState } from "react";
 

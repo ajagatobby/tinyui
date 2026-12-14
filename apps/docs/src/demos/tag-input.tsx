@@ -1,6 +1,6 @@
 "use client";
 
-import { Field, TagInput } from "@tinyui/react";
+import { Field, TagInput } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

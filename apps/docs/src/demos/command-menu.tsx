@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, CommandMenu, toast } from "@tinyui/react";
+import { Button, CommandMenu, toast } from "tinyui-react";
 import { CreditCard, House, Plus, Search, Store } from "lucide-react";
 
 export function Basic() {

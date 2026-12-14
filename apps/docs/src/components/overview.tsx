@@ -1,7 +1,7 @@
 "use client";
 
-import { Badge, Button, type DateRange, DateRangePicker, PanelGrid, ScrollArea, TopBar } from "@tinyui/react";
-import { Stat } from "@tinyui/react/charts";
+import { Badge, Button, type DateRange, DateRangePicker, PanelGrid, ScrollArea, TopBar } from "tinyui-react";
+import { Stat } from "tinyui-react/charts";
 import { Download, LayoutDashboard } from "lucide-react";
 import { useState } from "react";
 import { Stacked } from "@/demos/area-chart";

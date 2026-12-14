@@ -1,6 +1,6 @@
 "use client";
 
-import { EventCalendar, toast, type CalendarEvent } from "@tinyui/react";
+import { EventCalendar, toast, type CalendarEvent } from "tinyui-react";
 
 const EVENTS: CalendarEvent[] = [
   { id: "1", day: "2026-12-01", title: "Payday", hue: 5 },

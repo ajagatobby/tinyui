@@ -1,6 +1,6 @@
 "use client";
 
-import { ContextMenu, toast, type MenuItem } from "@tinyui/react";
+import { ContextMenu, toast, type MenuItem } from "tinyui-react";
 import { Copy, FileText, FolderInput, Pencil, Trash2 } from "lucide-react";
 
 const ITEMS: MenuItem[] = [

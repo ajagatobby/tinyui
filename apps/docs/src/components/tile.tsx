@@ -1,4 +1,4 @@
-import { Badge } from "@tinyui/react";
+import { Badge } from "tinyui-react";
 import Link from "next/link";
 import { THUMBS } from "@/components/thumbs";
 import type { Doc } from "@/registry";

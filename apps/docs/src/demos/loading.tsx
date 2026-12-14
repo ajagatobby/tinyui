@@ -1,4 +1,4 @@
-import { Skeleton, Spinner } from "@tinyui/react";
+import { Skeleton, Spinner } from "tinyui-react";
 
 export function Rows() {
   return (

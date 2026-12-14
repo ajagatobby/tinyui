@@ -1,6 +1,6 @@
 "use client";
 
-import { AppShell, Badge, DENSITIES, IconButton, Kbd, Menu, setDensity, Sidebar, SidebarBrand, SidebarGroup, SidebarItem, SidebarTree } from "@tinyui/react";
+import { AppShell, Badge, DENSITIES, IconButton, Kbd, Menu, setDensity, Sidebar, SidebarBrand, SidebarGroup, SidebarItem, SidebarTree } from "tinyui-react";
 import { Monitor, Moon, Palette, Search, Sun, SunMoon } from "lucide-react";
 import { useTheme } from "next-themes";
 import Link from "next/link";

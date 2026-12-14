@@ -1,7 +1,7 @@
 "use client";
 
-import { Switch } from "@tinyui/react";
-import { ChartPanel, Flow } from "@tinyui/react/charts";
+import { Switch } from "tinyui-react";
+import { ChartPanel, Flow } from "tinyui-react/charts";
 import { useState } from "react";
 
 export function Basic() {

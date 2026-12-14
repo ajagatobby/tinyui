@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, SpreadColumns } from "@tinyui/react/charts";
+import { ChartPanel, SpreadColumns } from "tinyui-react/charts";
 
 export function Basic() {
   // How many orders fall in each $25 band.

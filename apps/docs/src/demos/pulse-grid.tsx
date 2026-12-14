@@ -1,7 +1,7 @@
 "use client";
 
-import { IconButton, RollingNumber } from "@tinyui/react";
-import { ChartPanel, PulseGrid } from "@tinyui/react/charts";
+import { IconButton, RollingNumber } from "tinyui-react";
+import { ChartPanel, PulseGrid } from "tinyui-react/charts";
 import { Pause, Play } from "lucide-react";
 import { useInView } from "motion/react";
 import { useEffect, useRef, useState } from "react";

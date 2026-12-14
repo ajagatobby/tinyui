@@ -1,6 +1,6 @@
 "use client";
 
-import { Checkbox } from "@tinyui/react";
+import { Checkbox } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

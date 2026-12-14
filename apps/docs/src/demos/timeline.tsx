@@ -1,4 +1,4 @@
-import { Timeline } from "@tinyui/react";
+import { Timeline } from "tinyui-react";
 import { CreditCard, RotateCcw, Store, TriangleAlert } from "lucide-react";
 
 export function Basic() {

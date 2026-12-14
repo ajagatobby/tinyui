@@ -1,4 +1,4 @@
-import { Avatar, AvatarGroup, EntityIcon } from "@tinyui/react";
+import { Avatar, AvatarGroup, EntityIcon } from "tinyui-react";
 
 export function People() {
   return (

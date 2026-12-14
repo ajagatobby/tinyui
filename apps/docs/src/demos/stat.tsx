@@ -1,7 +1,7 @@
 "use client";
 
-import { PanelGrid } from "@tinyui/react";
-import { Stat } from "@tinyui/react/charts";
+import { PanelGrid } from "tinyui-react";
+import { Stat } from "tinyui-react/charts";
 import { Package, RotateCcw, Scale } from "lucide-react";
 
 export function Basic() {

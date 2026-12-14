@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, PinBars } from "@tinyui/react/charts";
+import { ChartPanel, PinBars } from "tinyui-react/charts";
 
 export function Basic() {
   return (

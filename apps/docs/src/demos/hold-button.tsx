@@ -1,6 +1,6 @@
 "use client";
 
-import { HoldButton, toast } from "@tinyui/react";
+import { HoldButton, toast } from "tinyui-react";
 import { LogOut, Trash2 } from "lucide-react";
 
 export function Basic() {

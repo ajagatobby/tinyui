@@ -1,6 +1,6 @@
 "use client";
 
-import { CellGrid, type CellColumn, type CellRow } from "@tinyui/react";
+import { CellGrid, type CellColumn, type CellRow } from "tinyui-react";
 import { useState } from "react";
 
 const USD = { style: "currency", currency: "USD", maximumFractionDigits: 0 } as const;

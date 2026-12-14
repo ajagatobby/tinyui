@@ -1,4 +1,4 @@
-import { Details, Score } from "@tinyui/react";
+import { Details, Score } from "tinyui-react";
 
 export function Basic() {
   return (

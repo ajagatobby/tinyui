@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckCards } from "@tinyui/react";
+import { CheckCards } from "tinyui-react";
 import { ChartColumn, CreditCard, Repeat, TrendingUp } from "lucide-react";
 import { useState } from "react";
 

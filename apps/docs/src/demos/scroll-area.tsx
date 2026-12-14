@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Menu, ScrollArea, Table, Td, Th, Tr } from "@tinyui/react";
+import { Button, Menu, ScrollArea, Table, Td, Th, Tr } from "tinyui-react";
 import { Columns3 } from "lucide-react";
 
 const EVENTS = ["Order paid", "Refund sent", "Checkout opened", "Coupon used", "Card declined", "Order shipped", "Review left", "Plan changed", "Payout sent", "Address fixed", "Order paid", "Dispute won", "Stock added", "Order paid"];

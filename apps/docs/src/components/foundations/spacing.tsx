@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, cn, Field, Fields, Input, SegmentedTabs, Table, Td, Th, Tr } from "@tinyui/react";
+import { Button, cn, Field, Fields, Input, SegmentedTabs, Table, Td, Th, Tr } from "tinyui-react";
 import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { HEIGHTS, STEPS } from "./tokens";

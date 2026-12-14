@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Checkbox, Input, SegmentedTabs, Switch } from "@tinyui/react";
+import { Button, Checkbox, Input, SegmentedTabs, Switch } from "tinyui-react";
 import { useState, type CSSProperties } from "react";
 import { RINGS } from "./tokens";
 import { useMeasure } from "./measure";

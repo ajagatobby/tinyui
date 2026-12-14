@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Menu, PanelGrid, SegmentedTabs, Slider } from "@tinyui/react";
+import { Button, Menu, PanelGrid, SegmentedTabs, Slider } from "tinyui-react";
 import { useState } from "react";
 import { CORNERS, SHADOWS } from "./tokens";
 import { variable } from "./measure";

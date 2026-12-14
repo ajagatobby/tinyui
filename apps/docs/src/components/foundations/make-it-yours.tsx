@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Checkbox, CopyButton, SegmentedTabs, Slider, Switch } from "@tinyui/react";
+import { Button, Checkbox, CopyButton, SegmentedTabs, Slider, Switch } from "tinyui-react";
 import { useState, type CSSProperties } from "react";
 import { contrast } from "./measure";
 
@@ -24,7 +24,7 @@ export function MakeItYours() {
       : []),
     ...(r !== 8 ? ([["--radius-control", `${r}px`], ["--radius-inner", `${r - 1}px`], ["--radius-panel", `${Math.round(r * 1.5)}px`]] as [string, string][]) : []),
   ];
-  const code = `@import "tailwindcss";\n@import "@tinyui/react/tokens.css";\n\n${vars.length ? `:root {\n${vars.map(([k, v]) => `  ${k}: ${v};`).join("\n")}\n}` : "/* Nothing to change. */"}`;
+  const code = `@import "tailwindcss";\n@import "tinyui-react/tokens.css";\n\n${vars.length ? `:root {\n${vars.map(([k, v]) => `  ${k}: ${v};`).join("\n")}\n}` : "/* Nothing to change. */"}`;
   return (
     <section aria-labelledby="yours" className="px-4 py-10 md:px-8 md:py-12">
       <h2 id="yours" className="type-page text-ink-strong">Make it yours</h2>

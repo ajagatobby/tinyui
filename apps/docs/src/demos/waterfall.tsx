@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, Waterfall } from "@tinyui/react/charts";
+import { ChartPanel, Waterfall } from "tinyui-react/charts";
 
 export function Basic() {
   const steps = [

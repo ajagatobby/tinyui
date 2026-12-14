@@ -1,7 +1,7 @@
 "use client";
 
-import { Button, EntityIcon, RollingNumber } from "@tinyui/react";
-import { ChartPanel, RaceBars } from "@tinyui/react/charts";
+import { Button, EntityIcon, RollingNumber } from "tinyui-react";
+import { ChartPanel, RaceBars } from "tinyui-react/charts";
 import { Pause, Play } from "lucide-react";
 import { useInView, useReducedMotion } from "motion/react";
 import { useEffect, useRef, useState } from "react";

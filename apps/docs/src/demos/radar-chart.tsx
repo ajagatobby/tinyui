@@ -1,7 +1,7 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
-import { ChartPanel, RadarChart } from "@tinyui/react/charts";
+import { SegmentedTabs } from "tinyui-react";
+import { ChartPanel, RadarChart } from "tinyui-react/charts";
 import { useState } from "react";
 
 const AXES = ["Delivery", "Price", "Quality", "Returns", "Help", "Website"];

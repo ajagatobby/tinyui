@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, ScrubChart } from "@tinyui/react/charts";
+import { ChartPanel, ScrubChart } from "tinyui-react/charts";
 
 const WEEKS = Array.from({ length: 16 }, (_, i) => `Week ${i + 1}`);
 const SERIES = [

@@ -1,7 +1,7 @@
 "use client";
 
-import { Badge, Button, Checkbox, Details, EmptyState, EntityIcon, HoverCard, IconButton, Menu, NameCell, Score, SearchInput, Select, Status, Table, Td, Th, Tr, type Tone } from "@tinyui/react";
-import { Sparkline } from "@tinyui/react/charts";
+import { Badge, Button, Checkbox, Details, EmptyState, EntityIcon, HoverCard, IconButton, Menu, NameCell, Score, SearchInput, Select, Status, Table, Td, Th, Tr, type Tone } from "tinyui-react";
+import { Sparkline } from "tinyui-react/charts";
 import { ChartNoAxesColumn, CircleDot, Copy, CreditCard, Ellipsis, Eye, Globe, Pause, SearchX, Users, Wallet } from "lucide-react";
 import { useState } from "react";
 import { SHOPS, type Shop } from "@/demos/sample";

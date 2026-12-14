@@ -1,7 +1,7 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
-import { ChartPanel, GoalRings } from "@tinyui/react/charts";
+import { SegmentedTabs } from "tinyui-react";
+import { ChartPanel, GoalRings } from "tinyui-react/charts";
 import { useState } from "react";
 
 const DAYS = {

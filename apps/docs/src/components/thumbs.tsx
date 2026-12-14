@@ -1,4 +1,4 @@
-import { Avatar, Button, IconButton, Input, Kbd, Score } from "@tinyui/react";
+import { Avatar, Button, IconButton, Input, Kbd, Score } from "tinyui-react";
 import { CircleCheck, Copy, CreditCard, Ellipsis, House, ListFilter, Pause, RefreshCw, Search, Store, Trash2, Users, X, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { Basic as Board } from "@/demos/board";

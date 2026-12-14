@@ -1,6 +1,6 @@
 "use client";
 
-import { SettingRow, Switch } from "@tinyui/react";
+import { SettingRow, Switch } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

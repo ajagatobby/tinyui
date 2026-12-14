@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Steps } from "@tinyui/react";
+import { Button, Steps } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

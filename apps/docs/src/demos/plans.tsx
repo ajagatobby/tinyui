@@ -1,6 +1,6 @@
 "use client";
 
-import { Plans, toast, type Plan } from "@tinyui/react";
+import { Plans, toast, type Plan } from "tinyui-react";
 
 const PLANS: Plan[] = [
   { value: "starter", name: "Starter", body: "For a first store.", month: 19, year: 15, features: ["1 store", "Payouts every week", "Email help"] },

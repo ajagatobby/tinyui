@@ -1,6 +1,6 @@
 "use client";
 
-import { TreeView, type TreeNode } from "@tinyui/react";
+import { TreeView, type TreeNode } from "tinyui-react";
 import { FileText, Folder, Image } from "lucide-react";
 import { useState } from "react";
 

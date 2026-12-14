@@ -1,4 +1,4 @@
-import { Badge, ScrollArea, TopBar } from "@tinyui/react";
+import { Badge, ScrollArea, TopBar } from "tinyui-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CopyPrompt } from "@/components/copy-prompt";

@@ -1,4 +1,4 @@
-import { Badge, Status } from "@tinyui/react";
+import { Badge, Status } from "tinyui-react";
 
 export function Badges() {
   return (

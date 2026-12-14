@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, toast } from "@tinyui/react";
+import { Button, toast } from "tinyui-react";
 
 export function Basic() {
   return (

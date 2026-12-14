@@ -1,6 +1,6 @@
 "use client";
 
-import { RadioGroup } from "@tinyui/react";
+import { RadioGroup } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

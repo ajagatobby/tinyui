@@ -1,6 +1,6 @@
 "use client";
 
-import { CommandMenu, DENSITIES, setDensity } from "@tinyui/react";
+import { CommandMenu, DENSITIES, setDensity } from "tinyui-react";
 import { AppWindow, BookOpen, LayoutDashboard, LayoutGrid, Monitor, Moon, Palette, PanelsTopLeft, Rocket, Sun, Table2 } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";

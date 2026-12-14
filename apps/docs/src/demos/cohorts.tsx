@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, Cohorts } from "@tinyui/react/charts";
+import { ChartPanel, Cohorts } from "tinyui-react/charts";
 
 export function Basic() {
   const curve = [1, 0.71, 0.58, 0.52, 0.48, 0.46];

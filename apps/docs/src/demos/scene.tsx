@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Scene, SceneCard, SceneSteps } from "@tinyui/react";
+import { Button, Scene, SceneCard, SceneSteps } from "tinyui-react";
 import { useState } from "react";
 
 const ORDER = [{ label: "Paid with Apple Pay", note: "$69.00" }, { label: "Order #2048 created", note: "Paid" }, { label: "Customer and address added" }];

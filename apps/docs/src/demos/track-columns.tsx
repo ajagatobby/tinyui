@@ -1,7 +1,7 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
-import { ChartPanel, TrackColumns } from "@tinyui/react/charts";
+import { SegmentedTabs } from "tinyui-react";
+import { ChartPanel, TrackColumns } from "tinyui-react/charts";
 import { useState } from "react";
 
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];

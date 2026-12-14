@@ -1,6 +1,6 @@
 "use client";
 
-import { LogoPicker } from "@tinyui/react";
+import { LogoPicker } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

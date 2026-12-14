@@ -186,7 +186,7 @@ Built on [Motion](https://motion.dev) (`motion/react`) and CSS. Before adding an
 
 ## Charts
 
-Import from `@tinyui/react/charts`. Wrap in `ChartPanel` and pass `table`, the same
+Import from `tinyui-react/charts`. Wrap in `ChartPanel` and pass `table`, the same
 numbers as text. Leave `table` out only when the chart already prints every value.
 
 | Question | Chart |
@@ -263,5 +263,5 @@ The steps are in the README and on the "Get started" page. Two things more:
 
 - An app that already has its own `ink`, `line`, `canvas`, `raised`, `hover` and `selected` colours imports `parts.css`
   instead of `tokens.css`. It adds only what is missing and leaves the rest of that app as it is.
-- Inside this repo the package is plain TypeScript, so an app needs `transpilePackages: ["@tinyui/react"]`. From npm
+- Inside this repo the package is plain TypeScript, so an app needs `transpilePackages: ["tinyui-react"]`. From npm
   it is already built.

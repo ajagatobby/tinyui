@@ -1,4 +1,4 @@
-# @tinyui/react
+# tinyui-react
 
 Open source premium UI components and blocks for your AI agent to build with. Forms, tables, menus, dialogs,
 navigation, calendars, onboarding and more than 30 charts. Light and dark, three sizes, reduced motion. React 19 and
@@ -8,17 +8,17 @@ Tailwind 4. MIT.
 types and code of each one.
 
 ```sh
-npm install @tinyui/react
+npm install tinyui-react
 ```
 
 ```css
 @import "tailwindcss";
-@import "@tinyui/react/tokens.css";
+@import "tinyui-react/tokens.css";
 ```
 
 ```tsx
-import { Button, UIProvider } from "@tinyui/react";
-import { Stat } from "@tinyui/react/charts";
+import { Button, UIProvider } from "tinyui-react";
+import { Stat } from "tinyui-react/charts";
 
 <UIProvider>
   <Stat label="Members" value="248" change={12} unit="" note="this month" />

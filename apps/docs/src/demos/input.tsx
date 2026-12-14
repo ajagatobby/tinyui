@@ -1,6 +1,6 @@
 "use client";
 
-import { CopyField, Field, Fields, Input, PasswordInput, SearchInput, Textarea } from "@tinyui/react";
+import { CopyField, Field, Fields, Input, PasswordInput, SearchInput, Textarea } from "tinyui-react";
 import { Globe, Mail } from "lucide-react";
 
 export function Basic() {

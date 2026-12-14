@@ -1,6 +1,6 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
+import { SegmentedTabs } from "tinyui-react";
 import { ChartColumn, LayoutGrid, List } from "lucide-react";
 import { useState } from "react";
 

@@ -15,7 +15,7 @@ function readTypes() {
   const found = new Map<string, { text: string; isType: boolean; from: string }>();
   for (const name of readdirSync(join(PACKAGE, "src"), { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f) && !f.endsWith("index.ts"))) {
     const file = ts.createSourceFile(name, readFileSync(join(PACKAGE, "src", name), "utf8"), ts.ScriptTarget.Latest, true);
-    const from = name.startsWith("charts") ? "@tinyui/react/charts" : "@tinyui/react";
+    const from = name.startsWith("charts") ? "tinyui-react/charts" : "tinyui-react";
     for (const node of file.statements) {
       if (ts.isTypeAliasDeclaration(node) || ts.isInterfaceDeclaration(node)) {
         if (!found.has(node.name.text)) found.set(node.name.text, { isType: true, from, text: node.getText().replace(/^export /, "") });
@@ -52,7 +52,7 @@ export function componentText(doc: Doc, level = 1) {
   const h = "#".repeat(level);
   const sources = doc.examples.map((e) => ({ ...e, code: demoSource(doc.slug, e.Demo[0]) }));
   types ??= readTypes();
-  const used = [...new Set(sources.flatMap((s) => [...s.code.matchAll(/^import \{([^}]+)\} from "@tinyui\/react[^"]*";$/gm)].flatMap(([, names]) => names.split(",").map((n) => n.trim().replace(/^type /, "").split(" as ")[0]))))];
+  const used = [...new Set(sources.flatMap((s) => [...s.code.matchAll(/^import \{([^}]+)\} from "tinyui-react[^"]*";$/gm)].flatMap(([, names]) => names.split(",").map((n) => n.trim().replace(/^type /, "").split(" as ")[0]))))];
   // A page is about the component it is named after. Where there is none, like "Loading", it is about all it uses.
   const own = types.has(pascal(doc.slug)) ? [pascal(doc.slug), ...used.filter((n) => n.startsWith(pascal(doc.slug)))] : used.filter((n) => n !== "Button");
   const api = signatures(own);
@@ -103,24 +103,16 @@ const intro = () => `# tinyui
 
 ## Install
 
-1. \`npm install @tinyui/react\`
-
-   If npm cannot find it, build it from the source, then install the file that makes:
-
-   \`\`\`sh
-   git clone --depth 1 ${REPO} /tmp/tinyui
-   (cd /tmp/tinyui && npx pnpm@10 install && cd packages/react && npx pnpm@10 pack)
-   npm install /tmp/tinyui/packages/react/tinyui-react-*.tgz
-   \`\`\`
+1. \`npm install tinyui-react\`
 2. In the main CSS file, after Tailwind:
 
    \`\`\`css
    @import "tailwindcss";
-   @import "@tinyui/react/tokens.css";
+   @import "tinyui-react/tokens.css";
    \`\`\`
 3. Load Inter with its \`opsz\` axis as \`--font-inter\` and Geist Mono as \`--font-geist-mono\`, on \`<html>\`.
-4. Put one \`<UIProvider>\` from \`@tinyui/react\` around the app.
-5. Charts come from \`@tinyui/react/charts\`, everything else from \`@tinyui/react\`.
+4. Put one \`<UIProvider>\` from \`tinyui-react\` around the app.
+5. Charts come from \`tinyui-react/charts\`, everything else from \`tinyui-react\`.
 
 ## Rules
 

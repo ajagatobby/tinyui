@@ -10,7 +10,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@tinyui/react": "workspace:*",
+    "tinyui-react": "workspace:*",
     "lucide-react": "^1.89.0",
     "motion": "^12.23.24",
     "next": "16.5.1",

@@ -1,7 +1,7 @@
 "use client";
 
-import { SegmentedTabs } from "@tinyui/react";
-import { ChartPanel, ComboChart } from "@tinyui/react/charts";
+import { SegmentedTabs } from "tinyui-react";
+import { ChartPanel, ComboChart } from "tinyui-react/charts";
 import { useState } from "react";
 
 const MONTHS = ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

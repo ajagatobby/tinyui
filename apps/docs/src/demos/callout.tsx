@@ -1,4 +1,4 @@
-import { Button, Callout } from "@tinyui/react";
+import { Button, Callout } from "tinyui-react";
 
 export function Tones() {
   return (

@@ -1,6 +1,6 @@
 "use client";
 
-import { Ring, TaskList, type Task } from "@tinyui/react";
+import { Ring, TaskList, type Task } from "tinyui-react";
 import { useState } from "react";
 
 const TASKS: Task[] = [

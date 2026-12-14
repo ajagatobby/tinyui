@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, CopyButton, Reveal, ScrollArea } from "@tinyui/react";
+import { Button, CopyButton, Reveal, ScrollArea } from "tinyui-react";
 import { Code } from "lucide-react";
 import { useState, type ReactNode } from "react";
 

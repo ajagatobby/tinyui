@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, RadialBars } from "@tinyui/react/charts";
+import { ChartPanel, RadialBars } from "tinyui-react/charts";
 
 export function Basic() {
   return (

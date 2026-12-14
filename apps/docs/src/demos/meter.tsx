@@ -1,4 +1,4 @@
-import { Meter } from "@tinyui/react";
+import { Meter } from "tinyui-react";
 
 export function Basic() {
   return (

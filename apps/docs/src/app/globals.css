@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@tinyui/react/tokens.css";
+@import "tinyui-react/tokens.css";
 
 /* Code samples carry both themes as variables. */
 .shiki,

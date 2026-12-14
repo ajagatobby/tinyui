@@ -1,6 +1,6 @@
 "use client";
 
-import { Combobox, EntityIcon } from "@tinyui/react";
+import { Combobox, EntityIcon } from "tinyui-react";
 import { useState } from "react";
 import { SHOPS } from "./sample";
 

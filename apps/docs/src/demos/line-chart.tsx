@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, LineChart } from "@tinyui/react/charts";
+import { ChartPanel, LineChart } from "tinyui-react/charts";
 
 export function Compare() {
   const weeks = Array.from({ length: 12 }, (_, i) => `W${i + 37}`);

@@ -1,6 +1,6 @@
 "use client";
 
-import { Field, Select } from "@tinyui/react";
+import { Field, Select } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

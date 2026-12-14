@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar, Button, Inbox, type InboxItem } from "@tinyui/react";
+import { Avatar, Button, Inbox, type InboxItem } from "tinyui-react";
 import { Banknote, TriangleAlert } from "lucide-react";
 import { useState } from "react";
 

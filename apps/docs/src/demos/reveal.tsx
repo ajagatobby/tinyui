@@ -1,6 +1,6 @@
 "use client";
 
-import { Reveal, Switch } from "@tinyui/react";
+import { Reveal, Switch } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Announcement, Badge, Button } from "@tinyui/react";
+import { Announcement, Badge, Button } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, Scatter } from "@tinyui/react/charts";
+import { ChartPanel, Scatter } from "tinyui-react/charts";
 
 export function Basic() {
   const points = Array.from({ length: 26 }, (_, i) => {

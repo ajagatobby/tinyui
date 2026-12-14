@@ -1,6 +1,6 @@
 "use client";
 
-import { ActionBar, Button, Checkbox, EntityIcon, toast } from "@tinyui/react";
+import { ActionBar, Button, Checkbox, EntityIcon, toast } from "tinyui-react";
 import { Archive, Tag } from "lucide-react";
 import { useState } from "react";
 import { SHOPS } from "./sample";

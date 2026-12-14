@@ -1,4 +1,4 @@
-import { ScrollArea, TopBar } from "@tinyui/react";
+import { ScrollArea, TopBar } from "tinyui-react";
 import { LayoutGrid } from "lucide-react";
 import type { Metadata } from "next";
 import { Tile } from "@/components/tile";

@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge, Button, Details, Score, Sheet, ModalClose, Timeline } from "@tinyui/react";
+import { Badge, Button, Details, Score, Sheet, ModalClose, Timeline } from "tinyui-react";
 import { CreditCard, Store, TriangleAlert } from "lucide-react";
 
 export function Basic() {

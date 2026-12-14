@@ -1,7 +1,7 @@
 "use client";
 
-import { AppShell, Avatar, Badge, Button, CommandMenu, EmptyState, Kbd, NameCell, PanelGrid, Rail, RailDivider, RailItem, ScrollArea, Sidebar, SidebarBrand, SidebarGroup, SidebarItem, SidebarTree, type Stage, StageStrip, Status, Table, Tabs, Td, Th, type Tone, TopBar, Tr } from "@tinyui/react";
-import { Stat } from "@tinyui/react/charts";
+import { AppShell, Avatar, Badge, Button, CommandMenu, EmptyState, Kbd, NameCell, PanelGrid, Rail, RailDivider, RailItem, ScrollArea, Sidebar, SidebarBrand, SidebarGroup, SidebarItem, SidebarTree, type Stage, StageStrip, Status, Table, Tabs, Td, Th, type Tone, TopBar, Tr } from "tinyui-react";
+import { Stat } from "tinyui-react/charts";
 import { ChartColumn, ChartPie, CreditCard, House, Inbox, Package, Plus, RotateCcw, Scale, Search, Settings, Store, Tag, Truck, UserRound, Users } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";

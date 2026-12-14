@@ -1,6 +1,6 @@
 "use client";
 
-import { AvatarGroup, Badge, Board, type BoardColumn, type Hue } from "@tinyui/react";
+import { AvatarGroup, Badge, Board, type BoardColumn, type Hue } from "tinyui-react";
 import { useState } from "react";
 
 type Card = { id: string; column: string; title: string; area: string; hue: Hue; due: string; people: string[] };

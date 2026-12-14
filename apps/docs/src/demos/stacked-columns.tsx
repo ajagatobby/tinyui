@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, StackedColumns } from "@tinyui/react/charts";
+import { ChartPanel, StackedColumns } from "tinyui-react/charts";
 
 export function Basic() {
   const data = [["Meta", 194, 56], ["TikTok", 128, 92], ["Google", 214, 86], ["Email", 170, 48], ["Direct", 74, 71], ["Other", 203, 64]].map(([label, a, b]) => ({ label: String(label), values: [Number(a) * 1000, Number(b) * 1000] }));

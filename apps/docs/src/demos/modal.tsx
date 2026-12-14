@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Field, Fields, Input, Modal, ModalClose, Select, Textarea, toast } from "@tinyui/react";
+import { Button, Field, Fields, Input, Modal, ModalClose, Select, Textarea, toast } from "tinyui-react";
 import { Plus } from "lucide-react";
 import { useState } from "react";
 

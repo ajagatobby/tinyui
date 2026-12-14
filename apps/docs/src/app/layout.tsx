@@ -1,4 +1,4 @@
-import { DensityScript, UIProvider } from "@tinyui/react";
+import { DensityScript, UIProvider } from "tinyui-react";
 import type { Metadata } from "next";
 import { ThemeProvider } from "next-themes";
 import { Geist_Mono, Inter } from "next/font/google";

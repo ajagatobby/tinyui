@@ -1,6 +1,6 @@
 "use client";
 
-import { Pagination } from "@tinyui/react";
+import { Pagination } from "tinyui-react";
 import { useState } from "react";
 
 export function Basic() {

@@ -1,4 +1,4 @@
-import { Progress } from "@tinyui/react";
+import { Progress } from "tinyui-react";
 
 export function Basic() {
   return (

@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, IconButton, InfoTip, Tooltip } from "@tinyui/react";
+import { Button, IconButton, InfoTip, Tooltip } from "tinyui-react";
 import { Link, RefreshCw } from "lucide-react";
 
 export function Basic() {

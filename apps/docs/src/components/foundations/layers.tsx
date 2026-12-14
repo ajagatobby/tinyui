@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, cn, ConfirmDialog, toast } from "@tinyui/react";
+import { Button, cn, ConfirmDialog, toast } from "tinyui-react";
 import { useState } from "react";
 import { LAYERS } from "./tokens";
 import { Group, Row, Rows, Rules } from "./parts";

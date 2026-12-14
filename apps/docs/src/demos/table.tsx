@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge, EntityIcon, NameCell, Score, Status, Table, Td, Th, Tr } from "@tinyui/react";
+import { Badge, EntityIcon, NameCell, Score, Status, Table, Td, Th, Tr } from "tinyui-react";
 import { ChartNoAxesColumn, CircleDot, CreditCard, Store } from "lucide-react";
 import { SHOPS } from "./sample";
 

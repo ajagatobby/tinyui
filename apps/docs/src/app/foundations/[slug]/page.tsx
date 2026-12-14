@@ -1,4 +1,4 @@
-import { ScrollArea, TopBar } from "@tinyui/react";
+import { ScrollArea, TopBar } from "tinyui-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";

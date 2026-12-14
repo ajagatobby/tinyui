@@ -1,7 +1,7 @@
 "use client";
 
-import { EntityIcon } from "@tinyui/react";
-import { ChartPanel, RankedBars } from "@tinyui/react/charts";
+import { EntityIcon } from "tinyui-react";
+import { ChartPanel, RankedBars } from "tinyui-react/charts";
 import { SHOPS } from "./sample";
 
 export function Basic() {

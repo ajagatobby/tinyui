@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar, Rail, RailDivider, RailItem, Sidebar, SidebarGroup, SidebarItem, SidebarTitle } from "@tinyui/react";
+import { Avatar, Rail, RailDivider, RailItem, Sidebar, SidebarGroup, SidebarItem, SidebarTitle } from "tinyui-react";
 import { ChartColumn, CreditCard, Funnel, Inbox, LayoutDashboard, Megaphone, Settings, ShoppingBag, Store, Tag, Users } from "lucide-react";
 import { useState } from "react";
 

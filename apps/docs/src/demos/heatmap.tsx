@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartPanel, Heatmap } from "@tinyui/react/charts";
+import { ChartPanel, Heatmap } from "tinyui-react/charts";
 
 export function Basic() {
   const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];

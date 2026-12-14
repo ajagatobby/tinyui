@@ -1,6 +1,6 @@
 "use client";
 
-import { Accordion, Badge, Button, Checkbox } from "@tinyui/react";
+import { Accordion, Badge, Button, Checkbox } from "tinyui-react";
 import { CreditCard, Store, Truck } from "lucide-react";
 
 export function Basic() {

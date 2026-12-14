@@ -1,6 +1,6 @@
 "use client";
 
-import { AreaChart, ChartPanel } from "@tinyui/react/charts";
+import { AreaChart, ChartPanel } from "tinyui-react/charts";
 
 export function Stacked() {
   const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
